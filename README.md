@@ -28,8 +28,8 @@ Los usuarios deberían poder:
 
 ### Links
 
-- [Solución](https://www.frontendmentor.io/solutions/responsive-landing-page-using-flexbox-fqHvc0n0Ei)
-- [URL del sitio](https://oliver-92.github.io/Fylo-Landing-Page/)
+- [Solución](https://www.frontendmentor.io/solutions/four-card-feature-section-using-css-grid-CcpvxnWwne)
+- [URL del sitio](https://oliver-92.github.io/Four-card-feature-section-challenge/)
 
 ## Mi proceso
 
@@ -40,7 +40,7 @@ Los usuarios deberían poder:
 - Grid
 - Metodología mobile-first
 
-### What I learned
+### Lo que aprendí
 
 Durante el desarrollo de este proyecto, reforcé mis conocimientos sobre maquetación con Grid y buenas prácticas para el diseño responsivo, utilizando grid-areas para estructurar el HTML. También trabajé en mantener una estructura clara del HTML antes de aplicar estilos.
 
